@@ -105,6 +105,10 @@ const formatTaskForDisplay = (task) => {
 };
 
 
+const addTask = (task) => {
+
+}
+
 //export
 module.exports = {
     filterTasks,

@@ -60,3 +60,8 @@ function getStudentSummary(student, tasks) {
 }
 
 console.log(getStudentSummary(student, tasks));
+
+module.exports = {
+    student,
+    tasks
+};
